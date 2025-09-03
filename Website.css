@@ -1,0 +1,315 @@
+.back{
+    background-color: #040e26;
+    
+}
+.btnBackColor{
+    background-color: #fc5e28;  
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 35px;
+    margin-top: 2px;
+}
+
+.btnBackColor1{
+    background-color: white; 
+    border: none;
+    border-radius: 5px;
+    height: 35px;
+    margin-top: 2px;
+    font-weight: bold;
+}
+
+.image{
+    height: 140px;
+    width: 140px;
+    margin-left: 20px;
+    padding-bottom: 10px;
+}
+
+.pColor{
+    color: #9999;
+}
+
+.pColor1{
+    color: #FFFFFF80;
+}
+
+.txtColor{
+    color:white;
+}
+
+.main{
+    height: 20%;
+}
+.logo{
+    color: #fc5e28;
+}
+
+.back1{
+    background-color: #fc5e28;
+}
+.abc0{
+    display: flex;
+    flex-direction: row;
+}
+
+.btnInquiry{
+    color: white;
+    border: 1px solid #1e3465;
+    background-color: #1e3465;
+    border-radius: 2%;
+    margin:7px 0px 7px 440px;
+    height: 40px;
+    width: 110px;
+}
+
+.mar{
+    margin:7px 0px 0px 5px;
+    padding-left: 2px;
+}
+
+.backImg{
+    background-image: url('https://www.shutterstock.com/image-photo/contractor-concept-background-top-view-600nw-578775166.jpg');
+    height: 95vh; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.backImg1{
+    background-image: url('constructor1.jpg');
+    background-repeat: no-repeat; 
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.style1{
+    background-color: #040e26;
+    height: 270px;
+    width: 1000px;
+}
+
+.style2{
+    background-color: #fc5e28;
+    height: 270px;
+    width: 1000px;
+}
+
+.icon1{
+    border-radius: 130px;
+    height: 90px;
+    width: 90px;
+    margin:10px 0px 0px 40px;
+}
+
+.icon2{
+    border-radius: 130px;
+    height: 90px;
+    width: 90px;
+    margin:10px 0px 0px 40px;
+}
+
+.txtColor1{
+    color: white;
+}
+
+.image1{
+    height: 550px;
+    width: 450px;
+}
+
+.image2{
+    height: 300px;
+    width: 1100px;
+    position: fixed;
+}
+
+.icon3{
+    float: inline-start;
+}
+
+.heading{
+    margin-top: 30px;
+}
+
+.vid{
+    width: 170px;
+}
+
+.heading1{
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnBackColor2{
+    background-color:#fc5e28;  
+    border: none;
+    border-radius: 5px;
+    height: 50px;
+    width: 190px;
+    margin-top: 2px;
+    font-weight: 500;
+    color: white;
+    
+}
+
+.btnBackColor3{
+    background-color:#040e26;  
+    border: none;
+    border-radius: 3px;
+    height: 50px;
+    width: 200px;
+    margin-top: 2px;
+    font-weight: 500;
+    color: white;
+    
+}
+
+.heading2{
+    text-align: center;
+}
+
+.heading3{
+    margin: 100px 10px 0px 170px;
+}
+
+.heading4{
+    margin: 40px 10px 0px 170px;
+}
+
+
+.backImg4{
+    background-image: url('image.png');
+    background-repeat: no-repeat; 
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.abc{
+    height: 100px;
+    width: 330px;
+    background-color: #fc5e28;
+    color: white;
+}
+
+.abc1{
+    height: 100px;
+    width: 330px;
+    background-color: white;
+}
+
+.icon4{
+    float: inline-start;
+    height: 80px;
+    width: 80px;
+    margin-right: 2px;
+}
+
+.heading5{
+    margin-left: 3px;
+}
+
+.logo2{
+    color: grey;
+}
+
+.build1{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.build{
+    height: 30px;
+    margin-left: 15px;
+    color: #fc5e28;
+    padding-top: 5px;
+    background-color: rgb(233, 230, 230);
+}
+
+.btnBackColor4{
+    background-color: white;
+    height: 150px;
+    width: 300px;
+    border-radius: 4px;
+    position: relative;
+    bottom: 130px;
+    left: 50px;
+    padding: 0px 20px 0px 20px;
+
+}
+
+.ht{
+    height: 350px;
+}
+
+.slideImg{
+
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+}
+
+.cen{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.blog{
+   width: 400px;
+    height: 270px;
+}
+
+.blog1{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    background-color: #fc5e28;
+    color: white;
+    height: 30px;
+    width: 250px;
+    font-size: 13px;
+    font-weight: 70px;
+    position: relative;
+    bottom: 30px;
+    left: 70px;
+}
+
+.blog2{
+    background-color: white;
+    height: 400px;
+    width: 300;
+}
+
+.blogBtn{
+    height: 45px;
+    width: 130px;
+    border-radius: 7px;
+    background-color: #040e26;
+    color: white;
+    border: none;
+}
+
+.copy{
+    /* border: 2px solid #FFFFFF80; */
+    color: #FFFFFF80;
+    border-top:1px solid #FFFFFF80;
+}
